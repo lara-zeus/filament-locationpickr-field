@@ -5,7 +5,7 @@
 @source '../views/**/*.blade.php';
 @source '../../src/**/*.php';
 
-@variant dark (&:where(.dark, .dark *));
+@custom-variant dark (&:where(.dark, .dark *));
 
 .locationPickr {
     min-height: 30vh;
